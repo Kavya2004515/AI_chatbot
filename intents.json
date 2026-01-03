@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello! How can I help you?", "Hi there! 😊"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye"],
+      "responses": ["Goodbye!", "Have a nice day! 👋"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you"],
+      "responses": ["You're welcome!", "Happy to help 😊"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help", "Support", "I need help"],
+      "responses": ["Sure! Tell me your problem."]
+    }
+  ]
+}

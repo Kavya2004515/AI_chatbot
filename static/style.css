@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+#chatbox {
+    width: 400px;
+    height: 400px;
+    background: white;
+    padding: 10px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+}
+
+input {
+    width: 300px;
+    padding: 10px;
+}

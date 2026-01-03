@@ -1,0 +1,5 @@
+Artificial intelligence is the simulation of human intelligence by machines.
+Machine learning is a subset of artificial intelligence.
+Flask is a lightweight Python web framework.
+Python is a popular programming language.
+NLTK is used for natural language processing.
